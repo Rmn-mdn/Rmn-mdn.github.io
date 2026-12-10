@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-10",
+    "titre": "PLF 2027 : ce que le Sénat a voté pour les médias et la publicité",
+    "source": "CB News",
+    "url": "https://www.cbnews.fr/medias/plf-2027-ce-que-senat-vote-les-medias-publicite",
+    "rubrique": "Communication",
+    "langue": "FR",
+    "retenu": "Le 9 décembre, le Sénat a adopté en première lecture un amendement créant une taxe de 3 % sur les recettes publicitaires réalisées en France par les moteurs de recherche, réseaux sociaux, plateformes vidéo et messageries, ainsi que sur les revenus des fournisseurs d'IA qui utilisent des contenus journalistiques. Le seuil est de 25 M€ par an, avec déduction des sommes versées aux éditeurs. Le texte n'est pas définitif et poursuit sa navette parlementaire.",
+    "commentaire": "Le texte peut encore changer, mais il montre que la rémunération des contenus par les plateformes et les acteurs de l'IA devient un sujet fiscal. Selon moi, ce dossier mérite d'être suivi de près par ceux qui construisent leur stratégie sur ces canaux."
+  },
+  {
+    "date": "2026-12-10",
+    "titre": "Creators are undervalued by $50 billion, but closing the gap with TV will take time",
+    "source": "Digiday",
+    "url": "https://digiday.com/media/creators-are-undervalued-by-50-billion-but-closing-the-gap-with-tv-will-take-time",
+    "rubrique": "Marketing digital",
+    "langue": "EN",
+    "retenu": "Comscore estime que le marketing de créateurs est sous-évalué de 50 Md$ en 2026, avec un CPM moyen de 7,50 $ contre 30 $ pour la TV linéaire. Selon un rapport WARC cité dans l'article, près de 3 marketeurs sur 4 comptent réduire leur budget TV linéaire en 2027. Les intervenants estiment que l'écart ne se résorbera pas en 12 mois, en partie faute de mesure comparable.",
+    "commentaire": "Le prix des créateurs reste en retard sur leur poids réel, et l'écart tient en partie à l'absence de mesure comparable. Avant de déplacer des budgets, je commencerais par définir comment mesurer ce que l'on achète."
+  },
+  {
     "date": "2026-12-07",
     "titre": "OpenAI says its AI disproved the smooth 4D Poincaré conjecture",
     "source": "The Next Web",
